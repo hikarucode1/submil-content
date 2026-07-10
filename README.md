@@ -12,6 +12,14 @@ https://hikarucode1.github.io/submil-content/student-plans.json
 https://hikarucode1.github.io/submil-content/cancellation-guides.json
 ```
 
+## 法務ページ (Web 公開)
+
+App Store Connect / アプリ内リンク用に GitHub Pages で公開する。
+
+```
+https://hikarucode1.github.io/submil-content/privacy-policy.html   # プライバシーポリシー (#52)
+```
+
 ## ファイル
 
 | ファイル | 用途 |
