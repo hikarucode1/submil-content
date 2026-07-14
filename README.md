@@ -18,6 +18,7 @@ App Store Connect / アプリ内リンク用に GitHub Pages で公開する。
 
 ```
 https://hikarucode1.github.io/submil-content/privacy-policy.html   # プライバシーポリシー (#52)
+https://hikarucode1.github.io/submil-content/terms.html            # 利用規約 (#53)
 ```
 
 ## ファイル
