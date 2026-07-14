@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>プライバシーポリシー | サブミル</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1b1b1f;
+    --muted: #5f6368;
+    --accent: #1a8a4a;
+    --border: #e2e4e8;
+    --card: #f6f8f7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c;
+      --fg: #e6e7ea;
+      --muted: #9aa0a6;
+      --accent: #4cc47f;
+      --border: #2b2e34;
+      --card: #1e2126;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 80px; }
+  header { border-bottom: 2px solid var(--accent); padding-bottom: 16px; margin-bottom: 8px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .app { color: var(--accent); font-weight: 700; }
+  .dates { color: var(--muted); font-size: 0.85rem; margin: 4px 0 0; }
+  h2 {
+    font-size: 1.15rem;
+    margin: 40px 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent);
+  }
+  h3 { font-size: 1rem; margin: 20px 0 8px; }
+  p, li { font-size: 0.96rem; }
+  a { color: var(--accent); }
+  ul { padding-left: 1.3em; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.9rem;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--card); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    margin: 16px 0;
+  }
+  .note { color: var(--muted); font-size: 0.85rem; }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.82rem; }
+  @media (max-width: 480px) { table { white-space: normal; } td, th { white-space: normal; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>プライバシーポリシー</h1>
+  <p class="app">サブミル (submil)</p>
+  <p class="dates">制定日: 2026年7月10日 ／ 最終更新日: 2026年7月10日</p>
+</header>
+
+<p>
+  本プライバシーポリシー(以下「本ポリシー」)は、iOS アプリ「サブミル」(以下「本アプリ」)における
+  利用者の情報の取り扱いについて定めるものです。本アプリを利用された場合、本ポリシーに同意したものとみなします。
+</p>
+
+<h2>1. 取得する情報と目的</h2>
+
+<h3>1-1. 端末内にのみ保存される情報</h3>
+<p>
+  利用者が登録するサブスクリプション情報(サービス名・金額・請求日・メモ等)、「これ要る?」評価の結果、
+  解約履歴などは、<strong>利用者の端末内にのみ保存</strong>され、当方のサーバーへ送信・収集されることはありません。
+  アプリの削除により、これらの情報も端末から消去されます。
+</p>
+
+<h3>1-2. 利用状況・診断のために取得する情報</h3>
+<p>
+  本アプリは、品質向上および不具合の把握のため、以下の第三者サービスを通じて情報を取得します。
+</p>
+<table>
+  <thead>
+    <tr><th>サービス</th><th>取得する主な情報</th><th>目的</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Firebase Analytics<br>(Google)</td>
+      <td>アプリの利用イベント(サブスク登録・評価完了・解約完了・リンクのタップ・シェア等)、
+        アプリインスタンス ID、端末・OS 情報、おおよその地域(IP アドレスに基づく)</td>
+      <td>機能改善・利用傾向の分析</td>
+    </tr>
+    <tr>
+      <td>Firebase Crashlytics<br>(Google)</td>
+      <td>クラッシュ発生時のログ、端末モデル・OS バージョン、動作状態などの診断情報</td>
+      <td>不具合の検知・修正</td>
+    </tr>
+    <tr>
+      <td>Google AdMob</td>
+      <td>広告識別子(IDFA)、端末情報、広告の表示・操作に関する情報</td>
+      <td>広告の配信・表示回数の計測</td>
+    </tr>
+  </tbody>
+</table>
+<p class="note">
+  ※ 上記のうち広告識別子(IDFA)を用いた追跡は、後述するトラッキングの許可(ATT)に同意いただいた場合にのみ行われます。
+</p>
+
+<h2>2. 第三者への提供・データの処理委託</h2>
+<p>
+  本アプリは、上記のとおり Google が提供する Firebase および AdMob を利用しており、
+  取得された情報はこれらのサービスの提供者である Google LLC によって処理されます。
+  Google における情報の取り扱いについては、以下をご参照ください。
+</p>
+<ul>
+  <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google プライバシー ポリシー</a></li>
+  <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase のプライバシーとセキュリティ</a></li>
+  <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob と Google のデータ利用について</a></li>
+</ul>
+<p>
+  当方は、法令に基づく場合を除き、利用者本人の同意なく上記以外の第三者へ個人情報を提供することはありません。
+</p>
+
+<h2>3. トラッキングと広告について</h2>
+<p>
+  本アプリは、iOS の「トラッキングの透明性(App Tracking Transparency)」に対応しています。
+  初回起動時に表示される許可ダイアログで、広告の最適化を目的とした追跡を許可するかどうかを選択できます。
+</p>
+<div class="card">
+  <strong>追跡・広告のオプトアウト方法</strong>
+  <ul>
+    <li>iOS の「設定 &gt; プライバシーとセキュリティ &gt; トラッキング」で、本アプリの追跡許可をいつでも変更できます。</li>
+    <li>「設定 &gt; プライバシーとセキュリティ &gt; Apple の広告」や広告識別子のリセットにより、パーソナライズを制限できます。</li>
+    <li>追跡を許可しない場合でも、本アプリはそのままご利用いただけます(表示される広告が最適化されないだけです)。</li>
+  </ul>
+</div>
+
+<h2>4. アフィリエイトリンクについて</h2>
+<p>
+  本アプリには、学割プラン等を紹介するアフィリエイトリンク(PR)が含まれる場合があります。
+  リンク先の外部サイトにおける情報の取り扱いは、各サイトのプライバシーポリシーに従います。
+</p>
+
+<h2>5. 情報の保管・保護</h2>
+<p>
+  取得した情報は、各サービス提供者が定める安全管理措置のもとで保管されます。
+  当方は、取得する情報を目的の達成に必要な範囲に限定するよう努めます。
+</p>
+
+<h2>6. お子様のプライバシー</h2>
+<p>
+  本アプリは、13 歳未満の子どもを対象としたものではなく、意図して子どもの個人情報を収集することはありません。
+</p>
+
+<h2>7. データの削除・開示の請求</h2>
+<p>
+  利用者は、本アプリに関して取得された自身の情報について、削除・開示・利用停止を請求できます。
+  下記のお問い合わせ先まで、件名に「サブミル データ削除請求」等と明記のうえご連絡ください。
+  本人確認のうえ、法令に従い合理的な範囲で対応します。
+</p>
+<ul>
+  <li>端末内のデータは、アプリを削除することでご自身で消去できます。</li>
+  <li>Firebase / AdMob 側で処理された情報の削除をご希望の場合は、お問い合わせ先までご連絡ください。</li>
+</ul>
+
+<h2>8. 本ポリシーの変更</h2>
+<p>
+  本ポリシーは、法令の変更やサービス内容の変更に応じて改定されることがあります。
+  重要な変更を行う場合は、本ページ上での掲示またはアプリ内での通知により周知します。
+  改定後に本アプリを利用された場合、変更後の本ポリシーに同意したものとみなします。
+</p>
+
+<h2>9. お問い合わせ先</h2>
+<p>
+  本ポリシーおよび本アプリに関するお問い合わせは、以下までご連絡ください。
+</p>
+<div class="card">
+  アプリ名: サブミル (submil)<br>
+  連絡先: <a href="mailto:hikaruken0126@gmail.com">hikaruken0126@gmail.com</a>
+</div>
+
+<footer>
+  &copy; 2026 サブミル. 本ページは App Store 掲載および利用者向けの案内を目的としています。
+</footer>
+</div>
+</body>
+</html>
